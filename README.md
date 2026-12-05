@@ -4,7 +4,9 @@ A comprehensive cell migration analysis tool for processing and analyzing cell t
 
 ## 🚀 Live Demo
 
-[Streamlit App Link - Coming Soon]
+[https://celltrack-jalal.streamlit.app/](https://celltrack-jalal.streamlit.app/)
+
+If Streamlit shows a sleeping-app screen, click **Yes, get this app back up!** and wait for it to start.
 
 ## 📋 Features
 
@@ -140,7 +142,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 For technical support or questions:
 - **Email**: jalal.rahbani@hotmail.com
-- **Website**: [Personal Website](https://jalalrahbani.github.io/-jalal-website/)
+- **Website**: [Personal Website](https://jalalrahbani.github.io/JalalWebsite/)
 - **GitHub**: [@jalalrahbani](https://github.com/jalalrahbani)
 
 ## 📄 License
